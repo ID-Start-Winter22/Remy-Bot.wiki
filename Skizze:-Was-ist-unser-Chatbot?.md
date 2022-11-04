@@ -5,7 +5,6 @@
 - im Supermarkt,
 - Geld sparen (Idee: mit Angeboten der Supermärkte verknüpft werden), 
 - Lebensmittelverschwendung reduzieren
--
 
 ## Was kann der Bot und was nicht?
 
