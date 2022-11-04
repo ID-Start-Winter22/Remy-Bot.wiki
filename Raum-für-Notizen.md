@@ -2,3 +2,4 @@
 - Gruppieren von Übergruppen
   - (Fette: alle fetten können zum anbraten verwendet werden)
   - (viele Milchprodukte können für das gleiche benutzt werden: Milch statt sahne)
+- Lieferanten lassen wir weg, weil zu kompliziert
