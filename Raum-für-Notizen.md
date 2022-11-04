@@ -1,1 +1,4 @@
 - Ratatouille Theme
+- Gruppieren von Übergruppen
+  - (Fette: alle fetten können zum anbraten verwendet werden)
+  - (viele Milchprodukte können für das gleiche benutzt werden: Milch statt sahne)
