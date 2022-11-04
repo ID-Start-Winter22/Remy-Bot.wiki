@@ -16,6 +16,7 @@
 - ggf. mit Gorillas/Flink gekoppelt zum schnellen bestellen der restlichen Zutaten.
 - Filter für Allergiker/Diäten usw.
 - gesunde/nachhaltige Rezepte hervorheben.
+- Grundnahrungsmittel die immer vorhanden sind.
 
 ### Er KANN NICHT:
 - nach Rezepten suchen
