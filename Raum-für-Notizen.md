@@ -6,3 +6,9 @@
 - keine zu komplizierten Rezepte, Augenmerk auf einfach Rezepte, Onepot
 - vielleicht Tipps? Zwiebelschalen & Salz 
 - vielleicht random Rezeptidee ohne vorherige Abfrage nach Zutaten 
+
+
+- Schwerpunkt des Bots: 
+    - einfache, schnelle Rezepte 
+    - Geldbeutel schonen 
+    - keine Lebensmittel verschwenden 
