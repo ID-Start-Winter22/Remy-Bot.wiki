@@ -1,4 +1,4 @@
-# Übersichtsseite zu Sprint 0
+# Übersicht
 
-User Research:
+## User Research:
 - jeder fragt einen Mitbewohner?
