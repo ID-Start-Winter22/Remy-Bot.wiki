@@ -12,3 +12,8 @@
 - keine zu komplizierten Rezepte, Augenmerk auf einfach Rezepte, Onepot
 - vielleicht Tipps? Zwiebelschalen & Salz 
 - vielleicht random Rezeptidee ohne vorherige Abfrage nach Zutaten 
+
+11.11.22
+- man kann sich generelle Rezeptinspo holen: angelehnt an "Auf gut Glück" - Button von Google 
+- viele sind mit Ihrem Einkauf grundsätzlich überfordert:  Bot erstellt mit Dir Rezepteplan und Einkaufsliste
+-> Pro: Du kaufst das, was Du anschließen auch verwertest - no food waste Gedanke wird aufgegriffen 
