@@ -1,6 +1,6 @@
 # Übersicht
 
-## User Research:
+## User Research
 
 * Stakeholder Map erstellen (Zielgruppe definieren)
 * Fragesammlung für Nutzer-Interviews und Interviewleitfaden erstellen
@@ -11,20 +11,20 @@
 
 
 
-## Charakter des Chatbots:
+## Charakter des Chatbots
 
 * Charakterbeschreibung passend zur Zielgruppe
 * Auswahl an 5 – 10 Chatbot Icons gestalten (eines auswählen)
 * 5 – 10 Namensideen entwickeln (eine auswählen)
 
 
-## Verhalten des Chatbots:
+## Verhalten des Chatbots
 
 * Storyboard erstellen, welches unterschiedliche Situationen darstellt, wie sich der Chatbot verhalten könnte
 
 
 
-## Implementierung:
+## Implementierung
 
 * Implementierung mit Rasa
 * orientiert an "einfacherChatbot", jedoch mit thematischem Bezug auf unseren Rezepte-Bot
@@ -32,13 +32,13 @@
 
 
 
-## Präsentation (25.11.):
+## Präsentation (25.11.)
 
 * wichtigste Informationen zusammenfassen
 * Präsentation zu Sprint 0 erstellen
 
 
 
-## Planung von Sprint 1:
+## Planung von Sprint 1
 
 * Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
