@@ -10,8 +10,14 @@
 * konkretes Problem benennen/ Fragestellung formulieren
 
 
+
 ## Charakter des Chatbots:
 
 * Charakterbeschreibung passend zur Zielgruppe
 * Auswahl an 5 – 10 Chatbot Icons gestalten (eine auswählen)
 * 5 – 10 Namensideen entwickeln (eine auswählen)
+
+
+## Verhalten des Chatbots:
+
+* Storyboard erstellen, welches unterschiedliche Situationen darstellt, wie sich der Chatbot verhalten könnte
