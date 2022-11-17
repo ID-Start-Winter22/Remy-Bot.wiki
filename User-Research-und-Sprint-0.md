@@ -21,3 +21,24 @@
 ## Verhalten des Chatbots:
 
 * Storyboard erstellen, welches unterschiedliche Situationen darstellt, wie sich der Chatbot verhalten könnte
+
+
+
+## Implementierung:
+
+* Implementierung mit Rasa
+* orientiert an "einfacherChatbot", jedoch mit thematischem Bezug auf unseren Rezepte-Bot
+* Chatbot Ordner in GitHub Repository pushen
+
+
+
+##Präsentation (25.11.):
+
+* wichtigste Informationen zusammenfassen
+* Präsentation zu Sprint 0 erstellen
+
+
+
+##Planung von Sprint 1:
+
+* Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
