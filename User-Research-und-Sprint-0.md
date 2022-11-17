@@ -14,7 +14,7 @@
 ## Charakter des Chatbots:
 
 * Charakterbeschreibung passend zur Zielgruppe
-* Auswahl an 5 – 10 Chatbot Icons gestalten (eine auswählen)
+* Auswahl an 5 – 10 Chatbot Icons gestalten (eines auswählen)
 * 5 – 10 Namensideen entwickeln (eine auswählen)
 
 
