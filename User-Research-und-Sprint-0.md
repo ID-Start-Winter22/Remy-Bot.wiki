@@ -8,3 +8,10 @@
 * Ergebnisse besprechen und zusammenfassen (wichtigste Erkenntnisse bezüglich Nutzer:innenverhalten herausfiltern, thematische Einteilung sowie Einteilung in "pains", "gains" und "überraschend")
 * Proto-Personas erstellen
 * konkretes Problem benennen/ Fragestellung formulieren
+
+
+## Charakter des Chatbots:
+
+* Charakterbeschreibung passend zur Zielgruppe
+* Auswahl an 5 – 10 Chatbot Icons gestalten (eine auswählen)
+* 5 – 10 Namensideen entwickeln (eine auswählen)
