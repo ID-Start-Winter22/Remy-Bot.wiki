@@ -32,13 +32,13 @@
 
 
 
-##Präsentation (25.11.):
+## Präsentation (25.11.):
 
 * wichtigste Informationen zusammenfassen
 * Präsentation zu Sprint 0 erstellen
 
 
 
-##Planung von Sprint 1:
+## Planung von Sprint 1:
 
 * Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
