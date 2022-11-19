@@ -6,8 +6,8 @@
 
 - Ratatouille Theme
 - Gruppieren von Übergruppen
-  - (Fette: alle fetten können zum anbraten verwendet werden)
-  - (viele Milchprodukte können für das gleiche benutzt werden: Milch statt sahne)
+  - (Fette: alle Fette können zum anbraten verwendet werden)
+  - (viele Milchprodukte können für das gleiche benutzt werden: Milch statt Sahne)
 - Lieferanten lassen wir weg, weil zu kompliziert
 - keine zu komplizierten Rezepte, Augenmerk auf einfach Rezepte, Onepot
 - vielleicht Tipps? Zwiebelschalen & Salz 
