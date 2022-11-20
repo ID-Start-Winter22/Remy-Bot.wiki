@@ -145,10 +145,79 @@ stories:
  - action: Antwort_Veraschiedung --> Chatbot: Danke, Bye!:)
  - Checkpoint: frage nach Feedback (optional) --> Chatbot: Waren meine Antworten hilfreich?
 
+Checkpoints können dazu genutzt werden um neue Stories zu triggern.
+
+Man sollte Stories aber kurz halten und nicht zu lang gestallten.
+
+**Rules**
+
+Sind kleine stücke eine Konversation die IMMER den selben Ausgang haben. Hier braucht man kein Machienlearning.
+
+rules: 
+  - rule: Begrüßungs Regel
+  steps:
+  - intent: Begrüßung
+  - action: utter_begrüßung
+
+
+Rules helfen deine Konversation zu strukturieren.
+
+Eine gutes Anwendungsbeispiel wäre zum Beispiel dein Konto Guthaben zu checken.
+
+
+**Intents**
+
+Intetns sind Klassen bei der bei dem jeder Input einer Klasse zugewiesen wird. Das heißt wenn man kein Machienlearnig einsetzt muss man selbst alle Möglichkeiten einer Intent Klasse festlegen. 
+
+Zum Beispiel:
+
+nlu:
+ - intent: greet_smalltak
+   examples:
+   - hi
+   - servus
+   - howdy
+   - hey
+   - sup
+   - grias di!
+
+Wenn du aber schon Daten gesammelt hast kannst du auch durch Daten Analyse diese art Content durch labeling sammeln.
 
 
 
 
+# Custom Actions
+
+**Dispatcher**(Versender) dieser Befehl erlaubt das senden von Nachrichten zurück an den User.
+
+**Tracker** Der Tracker untersucht den vom User eingegebenen Text und sammelt wichtige informationen wie Intents Enteties und Slots.
+
+
+**Domain** Damit kann der Bot auf die Daten im domain.yml file zugreifen.
+
+
+Beispiel:
+
+User: Hi, was kann ich mit **Tomaten** kochen?
+
+Nun muss der Bot verstehen das **Tomaten** eine/die **Entitiey: Zutat** ist.
+
+Dazu erstelle ich im nlu.yml folgendes:
+
+- intent: search_recepie --> title des intent
+  examples: | --> Beispiele für den bot zum nachschauen
+  - Hey was kann ich kochen?
+  - Hey was kann ich mit [Tomaten](zutaten) kochen? --> Beispiele für Optionen im Eingabe Text.
+  - was kann man mit [Tomaten](zutaten) machen? --> (zutaten) verweist auf eine liste mit ähnlichen Optionen
+  - kann man was mit [Tomaten](zutaten) kochen?
+- lookup: zutaten --> Lookup Table für Optionen
+  examples: |
+  - tomaten
+  - kartoffeln
+  - zuccini
+  - hackfleisch
+  - karotten
+  - fisch
 
 
 
