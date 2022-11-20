@@ -22,3 +22,146 @@ Die Files:
 
 6. rules.yml: Hier erstellst du regeln für deinen Dialog was der Chatbot darf und was nicht.
 
+
+
+# Das Domain File:
+
+Das ist wohl das wichtigste File in Rasa.
+
+Was finde ich hier drin?
+
+* Responses: Das sind die Antworten die dein ChatBot geben kann. System-driven
+
+* Intetns: Das sind Kategorien der dinge die der Nutzer eingeben könnte. User Driven.
+
+* Slots: Das sind Variablen (z.B: der Name des Users.) die während der Konversation von Chatbot genutzt werden um infos abzulegen und zu speichern. Sie könne vorübergehend gespeichert werden oder dauerhaft je nachdem wie man sie deklariert.
+
+* Enteties: Das sind Informationen die aus einer Konversation extrahiert werden um sie später zu nutzen.
+
+* Forms und Actions: Damit kann man festlegen nach welcher Logik der Chatbot vorgeht und welche dinge er tun kann (das kann sein das er sich zum Beispiel aus der Eingabe zweier Standorte erschließt das du eine Reise planst und er dir eine Route ausspuckt.)
+
+
+
+
+**Responses (Chatbot -> User):**
+
+Das sind die Antworten die man dem Chatbot zuweist. Diese Antworten gibt der Chatbot aus wenn er eine bestimmte Eingabe erhält die diese Antwort triggert.
+
+Zum Beispiel: 
+
+User: Ciao.
+Chatbot: Goodbye.
+
+Man kann die Antwort auch mit Variablen(Slots) füllen.
+
+
+name = Remy
+User: Ciao.
+Chatbot: Ciao {name}! -> Ciao Remy!
+
+Wenn der Slot keinen input bekommt Return er das word "None".
+
+FIY: man kann hier auch statt text Bilder oder andere Formate ausgeben lassen.
+
+
+**Intetnts (User -> Chatbot):**
+
+Innerhalb des Domain Files kann man eine Liste anlegen bei die den Namen der Klassen versteht die wir nutzen um bei bestimmten eingaben des users einen bestimmten Intent zu erkennen.
+
+
+Syntax der Response:
+
+response:  --> Keyword
+
+  utter_<name>: --> Immer mit utter beginnen danach mit Unterstrich den Namen der Response Class
+
+  - text: "Das ist ein Beispiel" --> Text der ausgespuckt werden soll.
+
+
+Info: Die intents bekommen ihre Informationen aus der nlu.yml
+
+
+
+Enteties:
+
+
+Slots:
+
+
+Forms und Actions:
+
+
+
+# Training Data und Rules
+
+
+Es gibt verschiedene Daten Typen innerhalb von Rasa:
+
+Pretrain Text Data:
+- Language models
+- Word embeddings
+- etc.
+
+User generated text:
+
+- Zum Beispiel verschiedene arten von Begrüßungen.
+
+
+Patterns of Conversation:
+
+Also wie ein Gespräch ablaufen kann bzw. welche Reaktionen es auf bestimmte trigger gibt.
+
+
+Am besten bekommt Daten wenn man echte Menschen mit der Maschine interagieren lassen kann und daraus die Daten zu ziehen.
+
+
+
+**Was sind Stories?**
+
+Das sind Trainingsdaten um deinen Chatbot eine Hilfestellung zu geben um in einer Konversation richtig reagieren zu können.
+
+Das heißt wenn dein chatbot einen input bekommt den er nicht versteht schaut er durch all deine Stories und wertet aus ob er was finden kann was ähnlich ist und such daraus die beste Option aus wenn er aber nichts findet spuckt er aus das er es nicht verstanden hat was du wolltest.
+
+Siehe hier für TED policy.
+
+
+Wie bekomme ich solche Stories?
+
+Entweder man hat eine Konversation mit dem Chatbot und füttert das machen learning damit oder man schreibt eigene Stories.
+
+
+Man kann das Interactive learning benutzen dazu gibt es ein interface bei dem man beide Seiten haben kann man ist User und Bot gleichzeitig und versucht mit sich selbst eine Konversation zu führen.
+
+Danach muss man den Assistent immer trainieren.
+
+
+Aufbau einer Story
+stories:
+ - story: Name der Story
+ steps: 
+ - intent: Begrüßung --> User: Hallo
+ - action: Antwort_begrüßung --> Chatbot: Hi wie gehts!
+ - intent: Verabschiedung --> User: Ciao!
+ - action: Antwort_Veraschiedung --> Chatbot: Danke, Bye!:)
+ - Checkpoint: frage nach Feedback (optional) --> Chatbot: Waren meine Antworten hilfreich?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
