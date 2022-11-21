@@ -188,6 +188,8 @@ Wenn du aber schon Daten gesammelt hast kannst du auch durch Daten Analyse diese
 
 # Custom Actions
 
+
+
 **Dispatcher**(Versender) dieser Befehl erlaubt das senden von Nachrichten zurück an den User.
 
 **Tracker** Der Tracker untersucht den vom User eingegebenen Text und sammelt wichtige informationen wie Intents Enteties und Slots.
@@ -219,8 +221,51 @@ Dazu erstelle ich im nlu.yml folgendes:
   - karotten
   - fisch
 
+Danach muss ich den intent in der rules.yml mit meiner action verbinden.
+
+- rule: Tell me to cook
+  steps: 
+  - intent: search_recepie
+  - action: action_search_recepie
+
+In der domain.yml wird dann alles verknüpft
+
+den intent in intents hinzufügen
+
+intent:
+ - search_recepie
+
+in den entities den Look Up table hinzufügen:
 
 
+entities:
+ - zutaten
+
+Und bei den actions die Action hinzufügen.
+
+actions: 
+  - action_search_recepie
+
+
+
+Schließlich muss alles richtig konfiguriert werden.
+Dazu gehen wir ins Config file:
+
+
+Die Rule im rules.yml muss IMMER folgender maßen aussehen:
+
+wir erstellen eine Class und geben ihr das Modul Action.
+
+class NameDerAction(Action):
+ 
+
+Innerhalb der Class erstellen wir zwei Methoden(das sind nur  Funktionen in einer Klasse).
+
+es muss immer die def name() und die def run() geben 
+
+name gibt den Namen der action zurück und run die eigentliche action also was es machen soll.
+
+Attribute für run und name.... KOMMEN NOCH
 
 
 
