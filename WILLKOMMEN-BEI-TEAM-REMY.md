@@ -1,4 +1,4 @@
-Auf unserer WIKI Seite findest du alle notwendigen Informationen über unser Entwicklungsprozess.
+Auf unserer WIKI Seite findest du alle notwendigen Informationen über unseren Entwicklungsprozess.
 
 
 ### **Sprint 0:**
