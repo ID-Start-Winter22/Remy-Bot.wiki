@@ -2,3 +2,6 @@
 
 
 * [RASA HOW TO](https://github.com/ID-Start-Winter22/chat-team-5.wiki.git)
+
+
+** Farbgebung **
