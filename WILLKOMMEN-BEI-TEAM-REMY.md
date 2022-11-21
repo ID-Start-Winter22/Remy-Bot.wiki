@@ -3,16 +3,16 @@ Auf unserer WIKI Seite findest du alle notwendigen Informationen über unser Ent
 
 ### **Sprint 0:**
 > * [User Research]()
-> * [Chatbot Charkter]()
+> * [Chatbot Charakter]()
 > * [Storyboard]()
 > * [Erste Implementierung]()
 
 
 ### **Sprint 1**
 > * [Kernfunktionen]()
-> * [Embeding and Deployment]()
+> * [Embedding and Deployment]()
 > * [Look & Feel]()
-> * [Protytpe & Test]()
+> * [Prototype & Test]()
 
 
 **Review**
