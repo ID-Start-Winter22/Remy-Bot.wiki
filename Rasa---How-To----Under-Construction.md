@@ -1,3 +1,5 @@
+![Rasa Logo](https://www.datocms-assets.com/30881/1636743855-rasaogimagegeneral.png?w=1000&fit=max&fm=jpg)
+
 # Rasa Befehle:
 
 1. rasa -h: Zeigt eine Übersicht der Funktionen von RASA.
