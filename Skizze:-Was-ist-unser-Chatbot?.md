@@ -9,7 +9,7 @@
 - kein Bestelldienst
 - kein Ratgeber zum Geld- und Food-Sparen 
 
-### Features: 
+## Features: 
 - Rezepte auf Basis der vorhandenen Zutaten vorschlagen
 - mehrere Vorschläge (max. 3 weil kein Overload erzeugt werden soll) in Kategorien:
   - Mögliche Kategorien: vegan, vegetarisch, proteinreich, saisonal, Fleisch, Fisch
