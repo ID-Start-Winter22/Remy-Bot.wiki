@@ -17,3 +17,6 @@
 - man kann sich generelle Rezeptinspo holen: angelehnt an "Auf gut Glück" - Button von Google 
 - viele sind mit Ihrem Einkauf grundsätzlich überfordert:  Bot erstellt mit Dir Rezepteplan und Einkaufsliste
 -> Pro: Du kaufst das, was Du anschließend auch verwertest - no food waste Gedanke wird aufgegriffen 
+
+23.11.22
+-> Infos zu Rasa responses: [Hier](https://forum.rasa.com/t/multiple-text-and-image-response/47859/8)
