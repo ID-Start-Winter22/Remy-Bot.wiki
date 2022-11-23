@@ -36,6 +36,15 @@ enthusiastisch, weil kochen ist sein Leben
 
 Besondere Persönlichkeitsmerkmale: fügt manchmal französische Wörter ein 
 
- 
+21.11 
+
+Farbschema
+-> orange - appetitanregend
+-> blau - technische Farbe für den Bot
+-> grau - von der Ratte 
+
+Namengebung – Remy -> verpsielt, nahbar, passend zur Persönlichkeit, ggf. Disney Assoziation – Remy in Kursiv geschrieben, weil es so an Penny und Subway erinnert & und mit essen in Verbindung gebracht wird – Recall & Recognition  
+
+
 23.11.22
 -> Infos zu Rasa responses: [Hier](https://forum.rasa.com/t/multiple-text-and-image-response/47859/8)
