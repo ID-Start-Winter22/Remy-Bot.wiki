@@ -43,9 +43,7 @@
 
 * Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
 
-## User Research
-## Chatbot Charakter
-## Storyboard
-![image](https://user-images.githubusercontent.com/116880103/203622250-e6030b0a-1f1f-487a-91d2-b73ae3ffd303.png)
-
-## Erste Implementierung
+# User Research
+# Chatbot Charakter
+# Storyboard
+# Erste Implementierung
