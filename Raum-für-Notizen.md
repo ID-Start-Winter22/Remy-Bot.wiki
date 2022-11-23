@@ -18,5 +18,23 @@
 - viele sind mit Ihrem Einkauf grundsätzlich überfordert:  Bot erstellt mit Dir Rezepteplan und Einkaufsliste
 -> Pro: Du kaufst das, was Du anschließend auch verwertest - no food waste Gedanke wird aufgegriffen 
 
+18.11.22
+Bot Persönlichkeitsgestaltung:
+gibt konkrete Antworten, die trotzdem teilweise emotional bzw. witzig sind, damit der Bot nahbar und sympathisch wirkt 
+hauptsächlich rational, da der Fokus auf der Vermittlung der Rezepte liegen soll (Kochprozess soll möglichst schnell gehen) 
+teilweise casual Sprache (französisch) um charmant und witzig zu wirken – jedoch nicht zu viel 
+
+Steckbrief: 
+Alter: jung 
+Geschlecht: männlich
+Tier: Ratte 
+
+Charaktereigenschaften: 
+nett, witzig, freundlich, motivierend, aufmunternd, wenn mal was nicht klappt,
+enthusiastisch, weil kochen ist sein Leben 
+
+Besondere Persönlichkeitsmerkmale: fügt manchmal französische Wörter ein 
+
+ 
 23.11.22
 -> Infos zu Rasa responses: [Hier](https://forum.rasa.com/t/multiple-text-and-image-response/47859/8)
