@@ -1,22 +1,23 @@
-## Wo kann unser Chatbot eingesetzt werden?
-- Im Alltag, 
-- in der Küche, 
-- beim Einkauf, 
-- im Supermarkt,
-- Geld sparen (Idee: mit Angeboten der Supermärkte verknüpft werden), 
-- Lebensmittelverschwendung reduzieren
+## Wofür kann unser Chatbot eingesetzt werden?
+- als Kochinspiration (Idee: mit nachhaltigen Lebensmittellieferanten verknüpfen)
+- zur Einkaufsplanung
+- Geld sparen (Idee: mit Angeboten der Supermärkte verknüpfen)
+- No Food Waste! -> Lebensmittelverschwendung reduzieren
 
 ## Was kann der Bot und was nicht?
+- der Bot ist kein Lieferant
+- kein Bestelldienst
+- kein Ratgeber zum Geld- und Food-Sparen 
 
-### Er KANN:
-- Rezepte auf Basis der vorhandenen Zutaten vorschlagen.
-- mehrere Vorschläge (max. 3) in div. Kategorien:
-  - (vegan, vegetarisch, proteinreich, saisonal, fleisch, fisch)
-  - (eine Zutat dazukaufen, 2 Zutaten dazukaufen, ...)
-- ggf. mit Gorillas/Flink gekoppelt zum schnellen bestellen der restlichen Zutaten.
-- Filter für Allergiker/Diäten usw.
-- gesunde/nachhaltige Rezepte hervorheben.
-- Grundnahrungsmittel die immer vorhanden sind.
+### Features: 
+- Rezepte auf Basis der vorhandenen Zutaten vorschlagen
+- mehrere Vorschläge (max. 3 weil kein Overload erzeugt werden soll) in Kategorien:
+  - Mögliche Kategorien: vegan, vegetarisch, proteinreich, saisonal, Fleisch, Fisch
+  - Mögliche Filter: eine Zutat dazu kaufen, 2 Zutaten dazu kaufen, ...
+- ggf. mit Gorillas/Flink/Alpacka gekoppelt zum schnellen bestellen der restlichen Zutaten.
+- Filter für Allergiker
+- gesunde/nachhaltige Rezepte hervorheben
+- Gewürze, Öl, die immer vorhanden sind
 
 ### Er KANN NICHT:
 - nach Rezepten suchen
