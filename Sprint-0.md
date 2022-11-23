@@ -60,7 +60,7 @@ Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleit
 
 ### Problemstellung
 
-# Wie können wir kochen für User*innen attraktiv gestalten, Food Waste vermeiden und dabei gleichzeitig auch noch Geld sparen? 
+### Wie können wir kochen für User*innen attraktiv gestalten, Food Waste vermeiden und dabei gleichzeitig auch noch Geld sparen? 
 
  
 # Chatbot Charakter
