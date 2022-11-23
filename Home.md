@@ -1,3 +1,1 @@
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/116880083/203618074-80aa2587-f65d-4bda-bd94-e99a960b7f75.png">
-
-RÉMY – Dein persönlicher Küchenassistent
+<img width="1105" alt="image" src="https://user-images.githubusercontent.com/116880083/203618391-cc077cc0-ab05-4908-8ee6-a6b37ed23582.png">
