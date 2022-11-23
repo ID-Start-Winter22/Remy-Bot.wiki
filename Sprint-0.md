@@ -42,3 +42,8 @@
 ## Planung von Sprint 1
 
 * Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
+
+## User Research
+## Chatbot Charakter
+## Storyboard
+## Erste Implementierung
