@@ -4,12 +4,12 @@
 - Geld sparen (Idee: mit Angeboten der Supermärkte verknüpfen)
 - No Food Waste! -> Lebensmittelverschwendung reduzieren
 
-## Was kann der Bot und was nicht?
+## Was kann der Bot nicht?
 - der Bot ist kein Lieferant
 - kein Bestelldienst
 - kein Ratgeber zum Geld- und Food-Sparen 
 
-## Features: 
+## Features 
 - Rezepte auf Basis der vorhandenen Zutaten vorschlagen
 - mehrere Vorschläge (max. 3 weil kein Overload erzeugt werden soll) in Kategorien:
   - Mögliche Kategorien: vegan, vegetarisch, proteinreich, saisonal, Fleisch, Fisch
