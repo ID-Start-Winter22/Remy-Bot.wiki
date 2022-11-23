@@ -19,6 +19,7 @@
 -> Pro: Du kaufst das, was Du anschließend auch verwertest - no food waste Gedanke wird aufgegriffen 
 
 18.11.22
+
 Bot Persönlichkeitsgestaltung:
 gibt konkrete Antworten, die trotzdem teilweise emotional bzw. witzig sind, damit der Bot nahbar und sympathisch wirkt 
 hauptsächlich rational, da der Fokus auf der Vermittlung der Rezepte liegen soll (Kochprozess soll möglichst schnell gehen) 
