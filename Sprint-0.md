@@ -44,6 +44,21 @@
 * Issues erstellen zu Embedding & Deployment, Look & Feel, Prototype & Test
 
 # User Research
+
+### Foodwaste
+
+Man würde gerne weniger wegschmeißen, was bei Lebensmitteln, die es nur in größeren Mengen zu kaufen gibt oft schwierig ist. V.a. frische Lebensmittel, da Nutzung nicht geplant wurde und Ideen/Zeit zur Verwendung fehlen. 
+
+### Rezeptsuche
+
+Oft werden exotische Zutaten für Gerichte benötigt, für die man sonst  keine Verwendung hat. Bei Rezeptsuche über Chefkoch, Instagram etc. zu viel Auswahl. 
+
+
+### Kochen als Prozess
+
+Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleitungen sinnvoll bezüglich Reihenfolge (z. B. Ofen vorheizen zuerst).  Je weniger man danach aufräumen/ spülen muss, desto besser (möglichst wenig Utensilien).  
+
+ 
 # Chatbot Charakter
 # Storyboard
 # Erste Implementierung
