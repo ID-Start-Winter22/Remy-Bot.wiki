@@ -19,15 +19,11 @@
 - gesunde/nachhaltige Rezepte hervorheben
 - Gewürze, Öl, die immer vorhanden sind
 
-### Er KANN NICHT:
-- nach Rezepten suchen
-- fertiges Essen bestellen/liefern
 
 ## Warum möchte ich den Bot nutzen?
-
 **Weil es praktisch ist.**<br> 
 Häufig hat man Lebensmittel übrig, die man nicht wegwerfen möchte.<br>
-Bequem: man muss nicht ewig nach passenden Rezepten suchen.<br>
+Mit dem Bot man muss nicht ewig nach passenden Rezepten suchen.<br>
 Inspiration: evtl. entdeckt man Rezepte mit einfachen Zutaten, die man vorher nicht kannte.<br>
 
 
