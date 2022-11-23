@@ -1,7 +1,7 @@
 Auf unserer WIKI Seite findest du alle notwendigen Informationen über unseren Entwicklungsprozess.
 
 
-### **Sprint 0:**
+### **Sprint 0**
 > * [User Research]()
 > * [Chatbot Charakter]()
 > * [Storyboard]()
