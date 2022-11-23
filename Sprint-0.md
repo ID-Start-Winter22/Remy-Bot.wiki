@@ -56,7 +56,11 @@ Oft werden exotische Zutaten für Gerichte benötigt, für die man sonst  keine 
 
 ### Kochen als Prozess
 
-Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleitungen sinnvoll bezüglich Reihenfolge (z. B. Ofen vorheizen zuerst).  Je weniger man danach aufräumen/ spülen muss, desto besser (möglichst wenig Utensilien).  
+Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleitungen sinnvoll bezüglich Reihenfolge (z. B. Ofen vorheizen zuerst).  Je weniger man danach aufräumen/ spülen muss, desto besser (möglichst wenig Utensilien). 
+
+### Problemstellung
+
+Wie können wir kochen für User*innen attraktiv gestalten, Food Waste vermeiden und dabei gleichzeitig auch noch Geld sparen? 
 
  
 # Chatbot Charakter
