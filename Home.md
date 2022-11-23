@@ -16,6 +16,12 @@ Für dieses Szenario haben wir Rémy ins Leben gerufen. Rémy hilft dir, deine �
 - Geld sparen (Idee: mit Angeboten der Supermärkte verknüpfen)
 - No Food Waste! -> Lebensmittelverschwendung reduzieren
 
+## Warum möchte ich den Bot nutzen?
+**Weil es praktisch ist.**<br> 
+Häufig hat man Lebensmittel übrig, die man nicht wegwerfen möchte.<br>
+Mit dem Bot man muss nicht ewig nach passenden Rezepten suchen.<br>
+Inspiration: evtl. entdeckt man Rezepte mit einfachen Zutaten, die man vorher nicht kannte.<br>
+
 ## Was kann der Bot nicht?
 - der Bot ist kein Lieferant
 - kein Bestelldienst
@@ -30,11 +36,4 @@ Für dieses Szenario haben wir Rémy ins Leben gerufen. Rémy hilft dir, deine �
 - Filter für Allergiker
 - gesunde/nachhaltige Rezepte hervorheben
 - Gewürze, Öl, die immer vorhanden sind
-
-
-## Warum möchte ich den Bot nutzen?
-**Weil es praktisch ist.**<br> 
-Häufig hat man Lebensmittel übrig, die man nicht wegwerfen möchte.<br>
-Mit dem Bot man muss nicht ewig nach passenden Rezepten suchen.<br>
-Inspiration: evtl. entdeckt man Rezepte mit einfachen Zutaten, die man vorher nicht kannte.<br>
 
