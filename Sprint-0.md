@@ -68,4 +68,7 @@ Wie können wir kochen für User*innen attraktiv gestalten, Food Waste vermeiden
 <img width="1476" alt="image" src="https://user-images.githubusercontent.com/116880083/203623921-791c9653-6b86-4c83-90a8-8d8b38c5d740.png">
 
 # Storyboard
+
+<img width="1246" alt="image" src="https://user-images.githubusercontent.com/116880083/203624157-ab8d8455-4c51-42a9-9d4c-40b1426b4621.png">
+
 # Erste Implementierung
