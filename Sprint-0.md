@@ -5,8 +5,9 @@
 <img width="1026" alt="image" src="https://user-images.githubusercontent.com/116880083/203769398-5915d5d0-4457-4412-aad2-22eca90ff8f0.png">
 
 ### Personas
-![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)
-![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
+
+
+![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
 
 
 
