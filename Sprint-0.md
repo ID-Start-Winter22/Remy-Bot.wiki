@@ -2,6 +2,9 @@
 
 ### Stakeholdermap
 
+<img width="531" alt="Bildschirm­foto 2022-11-24 um 14 36 09" src="https://user-images.githubusercontent.com/116880083/203797505-9a1ac063-0bd8-4e69-aecc-201bed6876b1.png">
+
+
 <img width="1026" alt="image" src="https://user-images.githubusercontent.com/116880083/203769398-5915d5d0-4457-4412-aad2-22eca90ff8f0.png">
 
 ### Personas
