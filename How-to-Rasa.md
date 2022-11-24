@@ -271,13 +271,21 @@ Attribute für run und name.... KOMMEN NOCH
 
 
 
+## Socket IO
 
 
 
 
+## Socket IO styling
 
 
+**Beispiel für HTML**
 
  
+<img width="686" alt="Bildschirm­foto 2022-11-24 um 14 41 24" src="https://user-images.githubusercontent.com/111286434/203798534-d6457d22-3300-4151-b1d4-62a169c01b3e.png">
+
+
+<img width="706" alt="Bildschirm­foto 2022-11-24 um 14 40 13" src="https://user-images.githubusercontent.com/111286434/203798231-1223d39f-857d-4ab3-8f3f-9e3fc86c94c5.png">
+
 
 
