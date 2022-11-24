@@ -85,11 +85,11 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 ### Persönlichkeit
 
-Hohes Aktivierungspotenzial: Ratten sind nicht nur Allesfresser, sondern auch sehr soziale Tiere. Mit ihnen werden starke Emotionen, wie Ekel oder Verniedlichung verbunden. So bleiben sie im Gedächtnis und passen außerdem gut zur Persönlichkeitsgestaltung des Bots.
+**Hohes Aktivierungspotenzial:** Ratten sind nicht nur Allesfresser, sondern auch sehr soziale Tiere. Mit ihnen werden starke Emotionen, wie Ekel oder Verniedlichung verbunden. So bleiben sie im Gedächtnis und passen außerdem gut zur Persönlichkeitsgestaltung des Bots.
 
-Recognize then Recall: Der Bot wird in Zusammenhang mit dem Film „Ratatouille“ gebracht und bleibt dadurch besser im Gedächtnis.
+**Recognize then Recall:** Der Bot wird in Zusammenhang mit dem Film „Ratatouille“ gebracht und bleibt dadurch besser im Gedächtnis.
 
-Ratte als Resteverwerter: Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein. 
+**Ratte als Resteverwerter:** Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein. 
 
 # Storyboard
 
