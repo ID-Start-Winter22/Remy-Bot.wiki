@@ -9,9 +9,6 @@
 
 <img width="792" alt="Bildschirm­foto 2022-11-24 um 14 26 41" src="https://user-images.githubusercontent.com/116880083/203795999-3c89b1d0-23bc-4ee8-afcb-428fd850f484.png">
 
-![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)
-![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
-
 
 
 ### Interview Leitfaden
@@ -63,15 +60,20 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 # Farbkonzept
 
-Orange rot, gelb -> wirken appetitanregend  
+**Orange rot, gelb**
+wirken appetitanregend  
 
-Blau -> ist wird mit Seriosität, Technik und Trust verbunden  
+**Blau**
+ist wird mit Seriosität, Technik und Trust verbunden  
 
-Grau -> gute Kontrastfarbe, für uns sehr passend zum Ratten-Theme  
+**Grau**
+gute Kontrastfarbe, für uns sehr passend zum Ratten-Theme  
 
-Rot haben wir als zu starke Signalfarbe empfunden -> ggf. Risiko für zu starke Emotionen bei User*innen 
+**Rot**
+haben wir als zu starke Signalfarbe empfunden (ggf. Risiko für zu starke Emotionen bei User*innen)
 
-Rot/gelb -> als Mc’Donalds-Farben stehen zu nah mit Fast Food in Verbindung und sprechen somit gegen unser Konzept 
+**Rot/gelb**
+als Mc’Donalds-Farben stehen zu nah mit Fast Food in Verbindung und sprechen somit gegen unser Konzept 
 
 ## Farbvorauswahl
 ![image](https://user-images.githubusercontent.com/116880103/203775687-20ad6719-8122-48fa-8c9c-afe4d2f76729.png)
