@@ -78,6 +78,11 @@ Wie können wir kochen für User*innen attraktiv gestalten, Food Waste vermeiden
 
 <img width="1476" alt="image" src="https://user-images.githubusercontent.com/116880083/203623921-791c9653-6b86-4c83-90a8-8d8b38c5d740.png">
 
+
+### Tone of voice
+
+Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Vermittlung der Rezepte liegen soll. Trotzdem sollen auch Emotionen dabei ein, da der Bot authentisch, zugänglich und sympathisch wirken soll. Als kleines zusätzliches Feature verwendet der Bot ab und zu einfache französische Wörter, was der Auflockerung dienen soll.
+
 # Storyboard
 
 <img width="1246" alt="image" src="https://user-images.githubusercontent.com/116880083/203624157-ab8d8455-4c51-42a9-9d4c-40b1426b4621.png">
