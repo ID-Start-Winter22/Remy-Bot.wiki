@@ -82,6 +82,7 @@ als Mc’Donalds-Farben stehen zu nah mit Fast Food in Verbindung und sprechen s
 Grün war aufgrund der natürlichen und nachhaltigen Assoziation lange in Diskussion, aber zum einen ist die Farbe stark von Lieferanten wie Hello Fresh eingenommen und zum anderen hat uns das Gesamtkonzept der Colorpalet nicht überzeugt. 
 
 ## Experimente im Chat 
+![Screenshot 2022-11-24 143833](https://user-images.githubusercontent.com/116880103/203798295-41f881b4-3576-4054-b52a-c44c5dc3e053.jpg)
 
 
 ## Endlösung
