@@ -52,7 +52,7 @@
 
 ### Interview Leitfaden
 
-<img width="1701" alt="image" src="https://user-images.githubusercontent.com/116880083/203769809-a112349a-9cc8-4ecb-b3e8-f486d996e9cb.png">
+<img width="1701" alt="image" src="https://user-images.githubusercontent.com/116880083/203769975-b512ae9c-4700-410e-a263-6056105e1723.png">
 
 
 
