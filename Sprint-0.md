@@ -50,6 +50,12 @@
 <img width="1026" alt="image" src="https://user-images.githubusercontent.com/116880083/203769398-5915d5d0-4457-4412-aad2-22eca90ff8f0.png">
 
 
+### Interview Leitfaden
+
+<img width="1701" alt="image" src="https://user-images.githubusercontent.com/116880083/203769809-a112349a-9cc8-4ecb-b3e8-f486d996e9cb.png">
+
+
+
 ### Foodwaste
 
 Man würde gerne weniger wegschmeißen, was bei Lebensmitteln, die es nur in größeren Mengen zu kaufen gibt oft schwierig ist. V.a. frische Lebensmittel, da Nutzung nicht geplant wurde und Ideen/Zeit zur Verwendung fehlen. 
