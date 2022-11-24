@@ -108,17 +108,15 @@ Rot haben wir als zu starke Signalfarbe empfunden -> ggf. Risiko für zu starke 
 
 Rot/gelb -> als Mc’Donalds-Farben stehen zu nah mit Fast Food in Verbindung und sprechen somit gegen unser Konzept 
 
-#Farbvorauswahl
+## Farbvorauswahl
 ![image](https://user-images.githubusercontent.com/116880103/203775687-20ad6719-8122-48fa-8c9c-afe4d2f76729.png)
 
 Grün war aufgrund der natürlichen und nachhaltigen Assoziation lange in Diskussion, aber zum einen ist die Farbe stark von Lieferanten wie Hello Fresh eingenommen und zum anderen hat uns das Gesamtkonzept der Colorpalet nicht überzeugt. 
 
-#Experimente im Chat 
-![image](https://user-images.githubusercontent.com/116880103/203775798-e7c6dcc2-ba57-4d59-b144-1b46348f058f.png)
-![image](https://user-images.githubusercontent.com/116880103/203775876-e888d6f9-3ab8-4a68-bd5d-43e241905279.png)
-![image](https://user-images.githubusercontent.com/116880103/203775932-aa115eba-e4b6-4c1a-b977-d62ca9ddd477.png)
+## Experimente im Chat 
 
-#Endlösung
+
+## Endlösung
 ![image](https://user-images.githubusercontent.com/116880103/203776059-54ea3fbf-6a6b-42f5-bfdc-50e19239f09b.png)
 
 
