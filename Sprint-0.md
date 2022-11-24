@@ -96,6 +96,12 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 **Ratte als Resteverwerter:** Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein. 
 
+
+# Icons
+
+<img width="1365" alt="image" src="https://user-images.githubusercontent.com/116880083/203792472-90bafec4-97a6-4b41-b3e0-ac80b383ec3a.png">
+
+
 # Farbkonzept
 
 Orange rot, gelb -> wirken appetitanregend  
