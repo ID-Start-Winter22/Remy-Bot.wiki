@@ -7,6 +7,8 @@
 ### Personas
 
 
+<img width="792" alt="Bildschirm­foto 2022-11-24 um 14 26 41" src="https://user-images.githubusercontent.com/116880083/203795999-3c89b1d0-23bc-4ee8-afcb-428fd850f484.png">
+
 ![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)
 ![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
 
