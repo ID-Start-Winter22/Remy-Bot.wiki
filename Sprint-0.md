@@ -99,7 +99,7 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 # Icons
 
-<img width="1365" alt="image" src="https://user-images.githubusercontent.com/116880083/203792472-90bafec4-97a6-4b41-b3e0-ac80b383ec3a.png">
+<img width="1377" alt="image" src="https://user-images.githubusercontent.com/116880083/203792635-a2b6d286-487d-4df2-a7f3-95b18b20763e.png">
 
 
 # Farbkonzept
