@@ -83,6 +83,14 @@ Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleit
 
 Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Vermittlung der Rezepte liegen soll. Trotzdem sollen auch Emotionen dabei ein, da der Bot authentisch, zugänglich und sympathisch wirken soll. Als kleines zusätzliches Feature verwendet der Bot ab und zu einfache französische Wörter, was der Auflockerung dienen soll.
 
+### Persönlichkeit
+
+Hohes Aktivierungspotenzial: Ratten sind nicht nur Allesfresser, sondern auch sehr soziale Tiere. Mit ihnen werden starke Emotionen, wie Ekel oder Verniedlichung verbunden. So bleiben sie im Gedächtnis und passen außerdem gut zur Persönlichkeitsgestaltung des Bots.
+
+Recognize then Recall: Der Bot wird in Zusammenhang mit dem Film „Ratatouille“ gebracht und bleibt dadurch besser im Gedächtnis.
+
+Ratte als Resteverwerter: Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein. 
+
 # Storyboard
 
 <img width="1246" alt="image" src="https://user-images.githubusercontent.com/116880083/203624157-ab8d8455-4c51-42a9-9d4c-40b1426b4621.png">
