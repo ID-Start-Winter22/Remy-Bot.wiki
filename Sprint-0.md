@@ -7,7 +7,8 @@
 ### Personas
 
 
-![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
+![image](https://user-images.githubusercontent.com/116880103/203772434-d47d3fc0-db6e-4493-9ea1-6d71a6acaa5e.png)
+![image](https://user-images.githubusercontent.com/116880103/203772525-40d085c0-7be4-477b-adef-c11d47a2a94b.png)
 
 
 
