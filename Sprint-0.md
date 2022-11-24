@@ -60,7 +60,7 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 # Farbkonzept
 
-**Orange rot, gelb**
+**Orange rot/ gelb**
 wirken appetitanregend  
 
 **Blau**
@@ -72,7 +72,7 @@ gute Kontrastfarbe, für uns sehr passend zum Ratten-Theme
 **Rot**
 haben wir als zu starke Signalfarbe empfunden (ggf. Risiko für zu starke Emotionen bei User*innen)
 
-**Rot/gelb**
+**Rot/ gelb**
 als Mc’Donalds-Farben stehen zu nah mit Fast Food in Verbindung und sprechen somit gegen unser Konzept 
 
 ## Farbvorauswahl
