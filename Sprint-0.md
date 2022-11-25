@@ -37,6 +37,7 @@ Je weniger Zeit das Kochen in Anspruch nimmt, desto besser.  Step-by-step Anleit
 
  
 # Chatbot Charakter
+[Figma Board mit Materialsammlung](https://www.figma.com/file/SE4QnnMFyrn2BfjIZEqrWy/Storyboard?node-id=0%3A1&t=RJgUeGf7XimqTPXF-1)
 
 <img width="1476" alt="image" src="https://user-images.githubusercontent.com/116880083/203623921-791c9653-6b86-4c83-90a8-8d8b38c5d740.png">
 
