@@ -52,7 +52,12 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 **Recognize then Recall:** Der Bot wird in Zusammenhang mit dem Film „Ratatouille“ gebracht und bleibt dadurch besser im Gedächtnis.
 
-**Ratte als Resteverwerter:** Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein. 
+**Ratte als Resteverwerter:** Das Image der Ratte als Allesfresser und Resteverwerter, das wenig Wert auf ein Gourmet Dasein legt, stimmt gut mit dem Lösungsansatz für den Bot überein.
+
+### Error-handling
+
+**Allgemeine Error-Message**
+"Pardon, da bin ich überfragt. Ich bin noch ein Koch in Ausbildung. Aber schreib mir gerne welche Zutaten du da hast und ich helfe dir daraus etwas leckeres zu kochen.🥘"
 
 
 # Icons
