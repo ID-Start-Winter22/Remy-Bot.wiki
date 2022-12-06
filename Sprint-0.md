@@ -86,7 +86,7 @@ Grün war aufgrund der natürlichen und nachhaltigen Assoziation lange in Diskus
 ![Screenshot 2022-11-24 143833](https://user-images.githubusercontent.com/116880103/203798295-41f881b4-3576-4054-b52a-c44c5dc3e053.jpg)
 
 
-## Endlösung
+## Finale Lösung
 ![image](https://user-images.githubusercontent.com/116880103/203776059-54ea3fbf-6a6b-42f5-bfdc-50e19239f09b.png)
 
 
