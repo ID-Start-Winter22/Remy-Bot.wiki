@@ -56,7 +56,7 @@ Der Chatbot soll einfache, konkrete Antworten liefern, da der Fokus auf der Verm
 
 ### Error-handling
 
-**Allgemeine Error-Message**
+**Allgemeine Error-Message:** </br>
 "Pardon, da bin ich überfragt. Ich bin noch ein Koch in Ausbildung. Aber schreib mir gerne welche Zutaten du da hast und ich helfe dir daraus etwas leckeres zu kochen.🥘"
 
 
