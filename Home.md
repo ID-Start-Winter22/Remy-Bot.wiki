@@ -1,4 +1,4 @@
-<img width="707" alt="image" src="https://user-images.githubusercontent.com/116880083/207616308-0259da07-caf3-4747-9531-ba5074a091aa.png">
+![Banner](https://user-images.githubusercontent.com/116880083/207632962-26e4fa2c-e2ab-44be-896e-494870ea0167.png)
 
 
 # Willkommen
