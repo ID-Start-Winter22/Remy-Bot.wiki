@@ -1,4 +1,4 @@
-![Banner](https://user-images.githubusercontent.com/116880083/207632962-26e4fa2c-e2ab-44be-896e-494870ea0167.png)
+![Banner 2](https://user-images.githubusercontent.com/116880083/207633716-86209804-9fb7-449f-b15b-2e80c9285aad.png)
 
 
 # Willkommen
