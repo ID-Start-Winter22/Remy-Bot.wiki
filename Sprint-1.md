@@ -21,14 +21,15 @@ Design PDFs verlinken!!!
 
 ## Fonts?
 
-## Charakter
-
-## Tone-of-voice
+## Charakter und Tone-of-voice
 
 ![Grafik_ToneOfVoice](https://user-images.githubusercontent.com/116880083/207870464-fe569cd8-00bb-475a-8659-5c232e5a4742.jpg)
 
+Der Charakter von Rémy zeichnet sich aus durch seine liebenswürdige und lässige Art. Die Parallelen zur kochenden Ratte im Disney-Film "Ratatouille" helfen dem Nutzer, sich ein genaueres Bild von Rémy zu machen und sich leichter in die Situation hinein zu versetzen.
 
-Tone-of-voice soll passend zum Charakter des Bots sein – authentisch, zugänglich und sympatisch. Die Umsetzung dessen erfolgt durch seine lässige, hin und wieder französische Redensart, sowie durch variationsreiche Emojis im Chat.
+Die kinderfreundliche Animation des Films trägt dazu bei, dass Rémy ein positives Gefühl beim Nutzer auslöst – egal welche Altersgruppe. 
+
+Der Tone-of-voice soll passend zum Charakter des Bots sein – authentisch, zugänglich und sympatisch. Die Umsetzung dessen erfolgt durch seine lässige, hin und wieder französische Redensart, sowie durch variationsreiche Emojis im Chat.
 
 
 ## Name
