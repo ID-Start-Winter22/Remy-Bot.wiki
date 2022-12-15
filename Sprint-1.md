@@ -25,6 +25,10 @@ Design PDFs verlinken!!!
 
 ## Tone-of-voice
 
+![Grafik_ToneOfVoice](https://user-images.githubusercontent.com/116880083/207870464-fe569cd8-00bb-475a-8659-5c232e5a4742.jpg)
+
+
+Tone-of-voice soll passend zum Charakter des Bots sein – authentisch, zugänglich und sympatisch. Die Umsetzung dessen erfolgt durch seine lässige, hin und wieder französische Redensart, sowie durch variationsreiche Emojis im Chat.
 
 
 ## Name
