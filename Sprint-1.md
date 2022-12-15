@@ -19,7 +19,9 @@ Design PDFs verlinken!!!
 <img width="471" alt="Bildschirm­foto 2022-12-14 um 16 34 22" src="https://user-images.githubusercontent.com/116880083/207640006-e1f4012f-cf2e-4b23-95e2-fbdb2ed16a01.png">
 
 
-## Fonts?
+## Fonts
+<img width="458" alt="Bildschirm­foto 2022-12-15 um 14 46 03" src="https://user-images.githubusercontent.com/116880083/207874928-c7a34f36-62ba-408d-afa2-7a2f07b11bbc.png">
+
 
 ## Charakter und Tone-of-voice
 
