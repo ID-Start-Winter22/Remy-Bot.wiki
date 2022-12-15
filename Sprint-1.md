@@ -37,5 +37,14 @@ Problem: "le" – männliches Pronomen im Französischen (der Chatbot soll gesch
 Rémy passt am bestem zum Charakter des Bots.
 
 
+# Kurzgeschichte
+
+Rémy ist eine junge und liebenswürdige Ratte. Er ist überaus freundlich, stets gut gelaunt und hat meist einen lockeren Spruch auf den Lippen. Rémy liebt es zu kochen! Seit kurzem ist er sogar Koch in Ausbildung und wird von dem besten 5-Sterne-Koch weit und breit unterrichtet. Chef Délicieux meinte, Rémy hätte ihn mit seiner Passion für schnelle, einfache Gerichte mit einfachen Zutaten einfach umgehauen.
+
+Rémy lebt in Frankreich – um genauer zu sein in Paris. Was viele nicht wissen: Paris genießt nicht nur den Ruf, die Stadt der Liebe zu sein, sondern sie ist auch für ihre fabelhaften Restaurants, Confiserien und Cafés bekannt. Leider ist Paris ebenso schön wie teuer und Rémys Familie hat nicht besonders viel Geld. So hat er sich schon früh darin versucht, auch mit kleinem Budget großartige Gerichte zu zaubern.
+
+Rémy ist von seiner Berufung so begeistert, dass er auch Dich gerne motivieren würde, öfter den Kochlöffel zu schwingen. Dazu hat er sich unzählige einfache Gerichte für den schmalen Geldbeutel ausgedacht, die Ihr zusammen kochen könnt. Schreib Rémy doch einfach mal ein paar Zutaten, die Du zu Hause hast und such Dir ein passendes Rezept aus seinen Vorschlägen aus. Und wer weiß – zusammen mit Rémy wird Dir das Kochen vielleicht bald schon ähnlich viel Freude bereiten wie ihm.
+
+
 
 
