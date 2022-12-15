@@ -46,5 +46,14 @@ Rémy lebt in Frankreich – um genauer zu sein in Paris. Was viele nicht wissen
 Rémy ist von seiner Berufung so begeistert, dass er auch Dich gerne motivieren würde, öfter den Kochlöffel zu schwingen. Dazu hat er sich unzählige einfache Gerichte für den schmalen Geldbeutel ausgedacht, die Ihr zusammen kochen könnt. Schreib Rémy doch einfach mal ein paar Zutaten, die Du zu Hause hast und such Dir ein passendes Rezept aus seinen Vorschlägen aus. Und wer weiß – zusammen mit Rémy wird Dir das Kochen vielleicht bald schon ähnlich viel Freude bereiten wie ihm.
 
 
+# Conversation Design Canvas
+<img width="1051" alt="Bildschirm­foto 2022-12-15 um 10 30 24" src="https://user-images.githubusercontent.com/116880083/207824295-e7a94600-38eb-4856-a92a-db7782d8bee1.png">
+
+# Conversation Design Worksheet
+<img width="1052" alt="Bildschirm­foto 2022-12-15 um 10 30 31" src="https://user-images.githubusercontent.com/116880083/207824417-fc4d5444-0292-49a4-839a-7e3838119d6d.png">
+
+
+
+
 
 
