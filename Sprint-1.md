@@ -1,6 +1,6 @@
 # Look & Feel
 
-PDF zum Bereich Design (Sprint 1):
+### PDF zum Bereich Design (Sprint 1):
 [SP1_Design_Manual-3.pdf](https://github.com/ID-Start-Winter22/Remy-Bot/files/10237675/SP1_Design_Manual-3.pdf)
 
 
