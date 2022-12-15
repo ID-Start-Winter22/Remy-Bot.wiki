@@ -60,6 +60,7 @@ Rémy ist von seiner Berufung so begeistert, dass er auch Dich gerne motivieren 
 <img width="1052" alt="Bildschirm­foto 2022-12-15 um 10 30 31" src="https://user-images.githubusercontent.com/116880083/207824417-fc4d5444-0292-49a4-839a-7e3838119d6d.png">
 
 # Dialogbeispiele
+<img width="725" alt="image" src="https://user-images.githubusercontent.com/116880083/207868099-04374dca-d605-43ad-93b5-7f002ec4941f.png">
 
 
 
