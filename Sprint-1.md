@@ -11,7 +11,10 @@
 
 ## Farbthema Überarbeitung
 
-<img width="458" alt="Bildschirm­foto 2022-12-15 um 10 01 08" src="https://user-images.githubusercontent.com/116880083/207817675-7b6e3c50-1532-4551-8bbe-5cc2c4d499ae.png">
+<img width="885" alt="Bildschirm­foto 2022-12-16 um 09 41 12" src="https://user-images.githubusercontent.com/116880083/208058613-f3311d83-3606-4235-893c-e02401df803d.png">
+
+
+<img width="305" alt="Bildschirm­foto 2022-12-16 um 09 42 07" src="https://user-images.githubusercontent.com/116880083/208058767-c9a880fb-0e48-4778-a82b-eb533b32c8d4.png">
 
 
 
@@ -62,6 +65,9 @@ Rémy ist eine junge und liebenswürdige Ratte. Er ist überaus freundlich, stet
 Rémy lebt in Frankreich – um genauer zu sein in Paris. Was viele nicht wissen: Paris genießt nicht nur den Ruf, die Stadt der Liebe zu sein, sondern sie ist auch für ihre fabelhaften Restaurants, Confiserien und Cafés bekannt. Leider ist Paris ebenso schön wie teuer und Rémys Familie hat nicht besonders viel Geld. So hat er sich schon früh darin versucht, auch mit kleinem Budget großartige Gerichte zu zaubern.
 
 Rémy ist von seiner Berufung so begeistert, dass er auch Dich gerne motivieren würde, öfter den Kochlöffel zu schwingen. Dazu hat er sich unzählige einfache Gerichte für den schmalen Geldbeutel ausgedacht, die Ihr zusammen kochen könnt. Schreib Rémy doch einfach mal ein paar Zutaten, die Du zu Hause hast und such Dir ein passendes Rezept aus seinen Vorschlägen aus. Und wer weiß – zusammen mit Rémy wird Dir das Kochen vielleicht bald schon ähnlich viel Freude bereiten wie ihm.
+
+![image](https://user-images.githubusercontent.com/116880083/208056928-d7840625-40dd-4a02-86fd-22c4844ad07b.png)
+
 
 
 
