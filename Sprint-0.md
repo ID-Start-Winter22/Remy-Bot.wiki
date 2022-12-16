@@ -102,4 +102,9 @@ Grün war aufgrund der natürlichen und nachhaltigen Assoziation lange in Diskus
 
 # Storyboard
 
+[Rémy Storyboard.pdf](https://github.com/ID-Start-Winter22/Remy-Bot/files/10243920/Remy.Storyboard.pdf)
+
+
+# Dialogbeispiele
+
 <img width="1246" alt="image" src="https://user-images.githubusercontent.com/116880083/203624157-ab8d8455-4c51-42a9-9d4c-40b1426b4621.png">
