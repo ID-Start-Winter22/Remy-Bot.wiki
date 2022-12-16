@@ -7,6 +7,7 @@
 ### PDF zum Bereich Design (Sprint 1):
 [SP1_Design_Manual-3.pdf](https://github.com/ID-Start-Winter22/Remy-Bot/files/10237675/SP1_Design_Manual-3.pdf)
 
+[Figma Board zum Designprozess](https://www.figma.com/file/SE4QnnMFyrn2BfjIZEqrWy/Storyboard?node-id=0%3A1&t=TixY3M2rEEmJFKLY-0)
 
 
 ## Farbthema Überarbeitung
