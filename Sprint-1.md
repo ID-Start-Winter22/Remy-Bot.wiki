@@ -27,7 +27,9 @@
 
 
 ## Fonts
-<img width="458" alt="Bildschirm­foto 2022-12-15 um 14 46 03" src="https://user-images.githubusercontent.com/116880083/207874928-c7a34f36-62ba-408d-afa2-7a2f07b11bbc.png">
+
+<img width="901" alt="Bildschirm­foto 2022-12-16 um 09 45 18" src="https://user-images.githubusercontent.com/116880083/208059420-9f76e39e-3c3a-499f-91bc-9fa5129f00de.png">
+
 
 
 ## Charakter und Tone-of-voice
