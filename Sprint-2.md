@@ -24,6 +24,11 @@
 Das Icon haben wir unverändert beibehalten, da sich an unserem Farbschema und am Design von Rémy als Gesicht unseres Projekts seit Sprint 1 soweit nichts geändert hat.
 Auch bei unseren User Testings haben wir viel positives Feedback zum Avatar und der gestalterischen Umsetzung erhalten.
 
+<img width="85" alt="Bildschirm­foto 2023-01-17 um 15 27 13" src="https://user-images.githubusercontent.com/116880083/212927220-1aa0a42a-c18e-40b1-b141-7770e59d25e6.png">
+
+Wir haben uns auf einen lustigen, enthusiastischen und motivierenden Charakter geeinigt, da diese Eigenschaften unserer Meinung nach besonders wichtig sind, um möglichst viel Spaß beim Nutzen des Bots bzw. auch beim Kochprozess selbst zu haben. Dieses Verhalten soll sich auch im Tone-of-voice widerspiegeln. Der Bot soll weniger formell, aber dennoch respektvoll und vor allem informativ sein. Die Parallele zu Rémy aus "Ratatouille" soll – auch wenn sich dessen Aussehen klar von unserem Bot unterscheidet – erkennbar sein. Auf Grund dessen war uns wichtig, Rémys Charaktereigenschaften vorrangig in seiner Ausdrucksweise im Chat hervorzuheben, weshalb wir einige Formulierungen nochmals überarbeitet haben.
+
+
 
 # Creative Vision
 
