@@ -3,6 +3,8 @@
 ### PDF zum Bereich Design (Sprint 2):
 [SP2_Design_Manual.pdf](https://github.com/ID-Start-Winter22/Remy-Bot/files/10435557/SP2_Design_Manual.pdf)
 
+# User Testing
+
 ![testing1](https://user-images.githubusercontent.com/116880103/212921093-bc7ff99c-29c1-4981-b91d-2a5e42fd6dcc.jpg)
 
 ![testing1](https://user-images.githubusercontent.com/116880103/212919830-a99621cf-e1a9-4d40-838d-e55cd3a8fcb9.jpg)
