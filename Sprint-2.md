@@ -10,3 +10,6 @@
 # Creative Vision
 
 ![Frame 3](https://user-images.githubusercontent.com/116880083/212920390-90fad830-f75e-4e9e-bc5b-0cdf21c37d0c.jpg)
+
+Link zur Figma-Datei:
+https://www.figma.com/file/Xcnw0wxL7jWekJyL30kLGW/Projektmodul-Digitales-Zuhause?node-id=0%3A1&t=sU2y03Otzeln0loT-0
