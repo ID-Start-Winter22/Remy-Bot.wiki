@@ -19,7 +19,10 @@
 
 # Look & Feel
 
-<img width="434" alt="Bildschirm­foto 2023-01-17 um 15 27 13" src="https://user-images.githubusercontent.com/116880083/212925839-9f277158-29c3-46d7-ad7e-d6ba7ed9a01b.png">
+<img width="200" alt="Bildschirm­foto 2023-01-17 um 15 27 13" src="https://user-images.githubusercontent.com/116880083/212926103-9b1bfab5-4b1c-4b2e-8b47-eba53f38d1a1.png">
+
+Das Icon haben wir unverändert beibehalten, da sich an unserem Farbschema und am Design von Rémy als Gesicht unseres Projekts seit Sprint 1 soweit nichts geändert hat.
+Auch bei unseren User Testings haben wir viel positives Feedback zum Avatar und der Gestaltung allgemein erhalten.
 
 
 # Creative Vision
