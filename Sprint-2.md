@@ -10,6 +10,11 @@
 ![testing1](https://user-images.githubusercontent.com/116880103/212919830-a99621cf-e1a9-4d40-838d-e55cd3a8fcb9.jpg)
 ![probanten](https://user-images.githubusercontent.com/116880103/212921320-4bea2ecc-ce9e-4c42-91eb-835b87f2222c.jpg)
 
+### Tone-of-voice und Evaluation
+
+<img width="435" alt="Bildschirm­foto 2023-01-17 um 15 23 09" src="https://user-images.githubusercontent.com/116880083/212923829-4bb09fac-8e94-40d2-aabe-d3c68f6e8c0f.png">
+
+
 # Look & Feel
 
 
