@@ -28,6 +28,8 @@ Auch bei unseren User Testings haben wir viel positives Feedback zum Avatar und 
 
 Wir haben uns auf einen lustigen, enthusiastischen und motivierenden Charakter geeinigt, da diese Eigenschaften unserer Meinung nach besonders wichtig sind, um möglichst viel Spaß beim Nutzen des Bots bzw. auch beim Kochprozess selbst zu haben. Dieses Verhalten soll sich auch im Tone-of-voice widerspiegeln. Der Bot soll weniger formell, aber dennoch respektvoll und vor allem informativ sein. Die Parallele zu Rémy aus "Ratatouille" soll – auch wenn sich dessen Aussehen klar von unserem Bot unterscheidet – erkennbar sein. Auf Grund dessen war uns wichtig, Rémys Charaktereigenschaften vorrangig in seiner Ausdrucksweise im Chat hervorzuheben, weshalb wir einige Formulierungen nochmals überarbeitet haben.
 
+<img width="356" alt="Bildschirm­foto 2023-01-17 um 15 27 13" src="https://user-images.githubusercontent.com/116880083/212929427-37ecf7b7-0867-4cce-929a-c3a34fedde0b.png">
+
 
 
 # Creative Vision
